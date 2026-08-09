@@ -15,7 +15,7 @@ const Footer = () => {
               <picture className>
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/ig-1.webp" type="image/webp" />
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/ig-1.jpg" type="image/jpeg" />
-                <img className="img-fluid d-block w-100 radius-main" src="wp-content/uploads/2023/06/ig-1.png" alt loading="lazy" />
+                <img className="img-fluid d-block w-100 radius-main" src="/site-content/uploads/2023/06/ig-1.png" alt loading="lazy" />
               </picture>
             </a>
           </div>
@@ -24,7 +24,7 @@ const Footer = () => {
               <picture className>
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/g-2.webp" type="image/webp" />
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/g-2.jpg" type="image/jpeg" />
-                <img className="img-fluid d-block w-100 radius-main" src="wp-content/uploads/2023/06/g-2.png" alt loading="lazy" />
+                <img className="img-fluid d-block w-100 radius-main" src="/site-content/uploads/2023/06/g-2.png" alt loading="lazy" />
               </picture>
             </a>
           </div>
@@ -33,7 +33,7 @@ const Footer = () => {
               <picture className>
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/g-3.webp" type="image/webp" />
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/g-3.jpg" type="image/jpeg" />
-                <img className="img-fluid d-block w-100 radius-main" src="wp-content/uploads/2023/06/g-3.png" alt loading="lazy" />
+                <img className="img-fluid d-block w-100 radius-main" src="/site-content/uploads/2023/06/g-3.png" alt loading="lazy" />
               </picture>
             </a>
           </div>
@@ -42,7 +42,7 @@ const Footer = () => {
               <picture className>
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/ig-4.webp" type="image/webp" />
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/ig-4.jpg" type="image/jpeg" />
-                <img className="img-fluid d-block w-100 radius-main" src="wp-content/uploads/2023/06/ig-4.png" alt loading="lazy" />
+                <img className="img-fluid d-block w-100 radius-main" src="/site-content/uploads/2023/06/ig-4.png" alt loading="lazy" />
               </picture>
             </a>
           </div>
@@ -51,7 +51,7 @@ const Footer = () => {
               <picture className>
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/g-5.webp" type="image/webp" />
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/g-5.jpg" type="image/jpeg" />
-                <img className="img-fluid d-block w-100 radius-main" src="wp-content/uploads/2023/06/g-5.png" alt loading="lazy" />
+                <img className="img-fluid d-block w-100 radius-main" src="/site-content/uploads/2023/06/g-5.png" alt loading="lazy" />
               </picture>
             </a>
           </div>
@@ -60,7 +60,7 @@ const Footer = () => {
     </div>
     <div className="footer-main flex-wrap w-100 px-main pt-64">
       <div className="d-block d-md-flex justify-content-between align-items-center text-enter">
-        <a href="index.html" className="d-block text-center text-md-start"><img src="wp-content/uploads/2025/12/royal-clinic-logo-pelne-poziom-full-color-rgb-2000px-w-72ppi-Photoroom-1.png" alt="Royal Clinic" className="img-fluid logo mx-auto" /></a>
+        <a href="index.html" className="d-block text-center text-md-start"><img src="/site-content/uploads/2025/12/royal-clinic-logo-pelne-poziom-full-color-rgb-2000px-w-72ppi-Photoroom-1.png" alt="Royal Clinic" className="img-fluid logo mx-auto" /></a>
         <div className="d-flex align-items-center justify-content-center pt-4  pt-md-0">
           <a href="https://www.instagram.com/royalclinicmedicalspa/" target="_blank" title="instagram" rel="nofollow">
             <svg className="footer-social" width={42} height={42} viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -104,7 +104,7 @@ const Footer = () => {
               <li className="pb-1"><a href="zabiegi/index.html" target className="link text-3" title="Treatments">Treatments</a></li>
               <li className="pb-1"><a href="blog/index.html" target className="link text-3" title="Knowledge">Knowledge</a></li>
               <li className="pb-1"><a href="o-nas/index.html" target className="link text-3" title="About Us">About Us</a></li>
-              <li className="pb-1"><a href="wp-content/uploads/2025/10/royal_clinic_wielun_cennik_2025.pdf" target="_blank" className="link text-3" title="Price list">Price list</a></li>
+              <li className="pb-1"><a href="/site-content/uploads/2025/10/royal_clinic_wielun_cennik_2025.pdf" target="_blank" className="link text-3" title="Price list">Price list</a></li>
               <li className="pb-1"><a href="kontakt/index.html" target className="link text-3" title="Contact">Contact</a></li>
             </ul>
           </div>
@@ -135,10 +135,10 @@ const Footer = () => {
             <p>Royal Clinic is a unique place where you can not only regenerate physically and mentally but also take care of your beauty and health. We offer services not only in the field of aesthetic medicine but also all kinds of massages and body rituals. Our specialty is laser hair removal.</p>
           </div>
           <div className="pt-40">
-            <a href="wp-content/uploads/2023/06/unia-pdf.pdf" target="_blank" nofollow>                                         <picture className>
+            <a href="/site-content/uploads/2023/06/unia-pdf.pdf" target="_blank" nofollow>                                         <picture className>
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/unia-1.webp" type="image/webp" />
                 <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/unia-1.jpg" type="image/jpeg" />
-                <img className="img-fluid d-block footer-unia" src="wp-content/uploads/2023/06/unia-1.png" alt loading="lazy" />
+                <img className="img-fluid d-block footer-unia" src="/site-content/uploads/2023/06/unia-1.png" alt loading="lazy" />
               </picture>
             </a>
           </div>

@@ -10,7 +10,7 @@ const Header = () => {
   <div className="menu-mobile js-menu-mobile">
     <div className="menu-mobile-header w-100 d-flex justify-content-between align-items-center">
       <div className>
-        <a href="index.html"><img src="wp-content/uploads/2025/12/royal-clinic-logo-pelne-poziom-full-color-rgb-2000px-w-72ppi-Photoroom.png" alt="Royal Clinic" className="img-fluid logo" /></a>
+        <a href="index.html"><img src="/site-content/uploads/2025/12/royal-clinic-logo-pelne-poziom-full-color-rgb-2000px-w-72ppi-Photoroom.png" alt="Royal Clinic" className="img-fluid logo" /></a>
       </div>
       <div>
         <svg width={32} height={32} viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" className="js-click-close-menu">
@@ -43,7 +43,7 @@ const Header = () => {
       <form action="https://royalclinic.pl/" className="w-100 menu-mobile-search">
         <div className="menu-mobile-search-top">
           <input name="s" type="text" className="menu-mobile-search-input js-menu-mobile-search-input" placeholder="Search..." />
-          <img src="wp-content/themes/starter_theme/dist/images/search.svg" className="menu-mobile-search-icon" alt="Search" />
+          <img src="/site-content/themes/starter_theme/dist/images/search.svg" className="menu-mobile-search-icon" alt="Search" />
         </div>
         <div id="jsInputHidden" className="menu-mobile-search-hidden">
           <div className="pt-20">
@@ -52,7 +52,7 @@ const Header = () => {
         </div>
       </form>
       <a href="sklep/index526a.html?vouchers=true" title="voucher" className="pt-12 d-block ">
-        <img src="wp-content/themes/starter_theme/dist/images/voucher-mobile.svg" className="voucher-img" alt="voucher" />
+        <img src="/site-content/themes/starter_theme/dist/images/voucher-mobile.svg" className="voucher-img" alt="voucher" />
       </a>
     </div>
   </div>
@@ -68,7 +68,7 @@ const Header = () => {
     </span>
     <div className="js-main-cart-wrap">
       <div className="cart-empty">
-        <img src="wp-content/themes/starter_theme/dist/images/cart.png" className="cart-empty-img" />
+        <img src="/site-content/themes/starter_theme/dist/images/cart.png" className="cart-empty-img" />
         <div className="cart-empty-bottom">
           <p className="cart-empty-text title-6 pb-20 font--light">Your cart is empty</p>
           <a href="sklep/index.html" className=" button button-radius button-big w-100">Start shopping</a>
@@ -95,10 +95,10 @@ const Header = () => {
             </li>
           </ul>
         </nav>
-        <img src="wp-content/themes/starter_theme/dist/images/hamburger.svg" className="js-click-hamburger d-block d-lg-none" />
+        <img src="/site-content/themes/starter_theme/dist/images/hamburger.svg" className="js-click-hamburger d-block d-lg-none" />
       </div>
       <div className="col-8 col-lg-4 d-flex text-center justify-content-center">
-        <a href="index.html"><img src="wp-content/uploads/2025/12/royal-clinic-logo-pelne-poziom-full-color-rgb-2000px-w-72ppi-Photoroom.png" alt="Royal Clinic" className="img-fluid logo" /></a>
+        <a href="index.html"><img src="/site-content/uploads/2025/12/royal-clinic-logo-pelne-poziom-full-color-rgb-2000px-w-72ppi-Photoroom.png" alt="Royal Clinic" className="img-fluid logo" /></a>
       </div>
       <div className="col-2 col-lg-4 d-flex justify-content-end">
         <nav className="menu menu-right">
@@ -110,7 +110,7 @@ const Header = () => {
               <span className="link menu-link menu-search text-uppercase text-1 js-click-search">Search</span>
             </li>
             <li className="menu-item menu-item-cart position-relative  js-cart-show">
-              <img src="wp-content/themes/starter_theme/dist/images/cart.svg" className="js-click-cart" />
+              <img src="/site-content/themes/starter_theme/dist/images/cart.svg" className="js-click-cart" />
             </li>
           </ul>
         </nav>
@@ -118,7 +118,7 @@ const Header = () => {
     </div>
     <form action="https://royalclinic.pl/" id="headerSearch" className="w-100 d-none align-items-center justify-content-between background-gray header-search  px-main">
       <input name="s" type="text" className="header-search-input" placeholder="Search..." />
-      <img src="wp-content/themes/starter_theme/dist/images/search.svg" className="js-click-form-search header-search-submit" alt="Search" />
+      <img src="/site-content/themes/starter_theme/dist/images/search.svg" className="js-click-form-search header-search-submit" alt="Search" />
     </form>
   </header>
       </div>

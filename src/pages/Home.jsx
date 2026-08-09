@@ -7,8 +7,8 @@ const Home = () => {
       <div>
   <section id="hero1" className="hero">
     <div className="w-100 hero-wrap position-relative d-flex align-items-center justify-content-center">
-      <img src="wp-content/uploads/2023/05/Image-Home.png" className="d-md-none d-block hero-img-iframe" />
-      <img src="wp-content/uploads/2023/05/Image-Home.png" className="d-md-block d-none hero-img hero-img-iframe" />
+      <img src="/site-content/uploads/2023/05/Image-Home.png" className="d-md-none d-block hero-img-iframe" />
+      <img src="/site-content/uploads/2023/05/Image-Home.png" className="d-md-block d-none hero-img hero-img-iframe" />
       <iframe src="https://player.vimeo.com/video/836545470?controls=0&background=1&muted=1&autoplay=1&loop=1" frameBorder={0} allow="autoplay; fullscreen" allowFullScreen className="hero-img hero-img-iframe" />
       <div className="container text-center">
         <h1 className="title-big color-secondary position-relative text-animation" data-delay={1}>Our passion, your beauty</h1>
@@ -27,7 +27,7 @@ const Home = () => {
           <picture className>
             <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/modelowanie-royal-clinic-1.webp" type="image/webp" />
             <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/modelowanie-royal-clinic-1.jpg" type="image/jpeg" />
-            <img className="img-fluid d-block " src="wp-content/uploads/2023/07/modelowanie-royal-clinic-1.png" alt loading="lazy" />
+            <img className="img-fluid d-block " src="/site-content/uploads/2023/07/modelowanie-royal-clinic-1.png" alt loading="lazy" />
           </picture>
         </div>
       </div>
@@ -37,7 +37,7 @@ const Home = () => {
           <picture className>
             <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/ipixel-home.webp" type="image/webp" />
             <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/ipixel-home.jpg" type="image/jpeg" />
-            <img className="img-fluid d-block " src="wp-content/uploads/2023/07/ipixel-home.png" alt loading="lazy" />
+            <img className="img-fluid d-block " src="/site-content/uploads/2023/07/ipixel-home.png" alt loading="lazy" />
           </picture>
         </div>
       </div>
@@ -47,7 +47,7 @@ const Home = () => {
           <picture className>
             <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/pielegnacja-home.webp" type="image/webp" />
             <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/pielegnacja-home.jpg" type="image/jpeg" />
-            <img className="img-fluid d-block " src="wp-content/uploads/2023/06/pielegnacja-home.png" alt loading="lazy" />
+            <img className="img-fluid d-block " src="/site-content/uploads/2023/06/pielegnacja-home.png" alt loading="lazy" />
           </picture>
         </div>
       </div>
@@ -62,7 +62,7 @@ const Home = () => {
                   <picture className>
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/modelowanie-royal-clinic-1.webp" type="image/webp" />
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/modelowanie-royal-clinic-1.jpg" type="image/jpeg" />
-                    <img className="img-fluid d-block " src="wp-content/uploads/2023/07/modelowanie-royal-clinic-1.png" alt />
+                    <img className="img-fluid d-block " src="/site-content/uploads/2023/07/modelowanie-royal-clinic-1.png" alt />
                   </picture>
                 </div>
                 <span className="d-block title-6 pt-3 w-100 text-center font--light">Body Contouring</span>
@@ -76,7 +76,7 @@ const Home = () => {
                   <picture className>
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/ipixel-home.webp" type="image/webp" />
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/ipixel-home.jpg" type="image/jpeg" />
-                    <img className="img-fluid d-block " src="wp-content/uploads/2023/07/ipixel-home.png" alt />
+                    <img className="img-fluid d-block " src="/site-content/uploads/2023/07/ipixel-home.png" alt />
                   </picture>
                 </div>
                 <span className="d-block title-6 pt-3 w-100 text-center font--light">Laser Therapy</span>
@@ -90,7 +90,7 @@ const Home = () => {
                   <picture className>
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/pielegnacja-home.webp" type="image/webp" />
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/pielegnacja-home.jpg" type="image/jpeg" />
-                    <img className="img-fluid d-block " src="wp-content/uploads/2023/06/pielegnacja-home.png" alt />
+                    <img className="img-fluid d-block " src="/site-content/uploads/2023/06/pielegnacja-home.png" alt />
                   </picture>
                 </div>
                 <span className="d-block title-6 pt-3 w-100 text-center font--light">Skincare</span>
@@ -104,7 +104,7 @@ const Home = () => {
                   <picture className>
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/modelowanie-royal-clinic-1.webp" type="image/webp" />
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/modelowanie-royal-clinic-1.jpg" type="image/jpeg" />
-                    <img className="img-fluid d-block " src="wp-content/uploads/2023/07/modelowanie-royal-clinic-1.png" alt />
+                    <img className="img-fluid d-block " src="/site-content/uploads/2023/07/modelowanie-royal-clinic-1.png" alt />
                   </picture>
                 </div>
                 <span className="d-block title-6 pt-3 w-100 text-center font--light">Body Contouring</span>
@@ -118,7 +118,7 @@ const Home = () => {
                   <picture className>
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/ipixel-home.webp" type="image/webp" />
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/ipixel-home.jpg" type="image/jpeg" />
-                    <img className="img-fluid d-block " src="wp-content/uploads/2023/07/ipixel-home.png" alt />
+                    <img className="img-fluid d-block " src="/site-content/uploads/2023/07/ipixel-home.png" alt />
                   </picture>
                 </div>
                 <span className="d-block title-6 pt-3 w-100 text-center font--light">Laser Therapy</span>
@@ -132,7 +132,7 @@ const Home = () => {
                   <picture className>
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/pielegnacja-home.webp" type="image/webp" />
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/pielegnacja-home.jpg" type="image/jpeg" />
-                    <img className="img-fluid d-block " src="wp-content/uploads/2023/06/pielegnacja-home.png" alt />
+                    <img className="img-fluid d-block " src="/site-content/uploads/2023/06/pielegnacja-home.png" alt />
                   </picture>
                 </div>
                 <span className="d-block title-6 pt-3 w-100 text-center font--light">Skincare</span>
@@ -146,7 +146,7 @@ const Home = () => {
                   <picture className>
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/modelowanie-royal-clinic-1.webp" type="image/webp" />
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/modelowanie-royal-clinic-1.jpg" type="image/jpeg" />
-                    <img className="img-fluid d-block " src="wp-content/uploads/2023/07/modelowanie-royal-clinic-1.png" alt />
+                    <img className="img-fluid d-block " src="/site-content/uploads/2023/07/modelowanie-royal-clinic-1.png" alt />
                   </picture>
                 </div>
                 <span className="d-block title-6 pt-3 w-100 text-center font--light">Body Contouring</span>
@@ -160,7 +160,7 @@ const Home = () => {
                   <picture className>
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/ipixel-home.webp" type="image/webp" />
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/07/ipixel-home.jpg" type="image/jpeg" />
-                    <img className="img-fluid d-block " src="wp-content/uploads/2023/07/ipixel-home.png" alt />
+                    <img className="img-fluid d-block " src="/site-content/uploads/2023/07/ipixel-home.png" alt />
                   </picture>
                 </div>
                 <span className="d-block title-6 pt-3 w-100 text-center font--light">Laser Therapy</span>
@@ -174,7 +174,7 @@ const Home = () => {
                   <picture className>
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/pielegnacja-home.webp" type="image/webp" />
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/pielegnacja-home.jpg" type="image/jpeg" />
-                    <img className="img-fluid d-block " src="wp-content/uploads/2023/06/pielegnacja-home.png" alt />
+                    <img className="img-fluid d-block " src="/site-content/uploads/2023/06/pielegnacja-home.png" alt />
                   </picture>
                 </div>
                 <span className="d-block title-6 pt-3 w-100 text-center font--light">Skincare</span>
@@ -201,7 +201,7 @@ const Home = () => {
                   <picture className>
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/PCA-BLEMISH-CONTROL-BAR-web.webp" type="image/webp" />
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/PCA-BLEMISH-CONTROL-BAR-web.jpg" type="image/jpeg" />
-                    <img className="img-fluid d-block w-100 radius-main" src="wp-content/uploads/2023/06/PCA-BLEMISH-CONTROL-BAR-web.png" alt loading="lazy" />
+                    <img className="img-fluid d-block w-100 radius-main" src="/site-content/uploads/2023/06/PCA-BLEMISH-CONTROL-BAR-web.png" alt loading="lazy" />
                   </picture>
                   <div className="button button-white product-tile-button button-radius">View product</div>
                   <div className="label product-tile-label radius-main">
@@ -219,7 +219,7 @@ const Home = () => {
                   <picture className>
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/PCA-FACIAL-WASH-web.webp" type="image/webp" />
                     <source srcSet="https://royalclinic.pl/wp-content/uploads/2023/06/PCA-FACIAL-WASH-web.jpg" type="image/jpeg" />
-                    <img className="img-fluid d-block w-100 radius-main" src="wp-content/uploads/2023/06/PCA-FACIAL-WASH-web.png" alt loading="lazy" />
+                    <img className="img-fluid d-block w-100 radius-main" src="/site-content/uploads/2023/06/PCA-FACIAL-WASH-web.png" alt loading="lazy" />
                   </picture>
                   <div className="button button-white product-tile-button button-radius">View product</div>
                   <div className="label product-tile-label radius-main">
@@ -242,8 +242,8 @@ const Home = () => {
   <section id="backgroundImage4" className="backgroundImage pt-120">
     <div className="px-main w-100">
       <div className="w-100 backgroundImage-wrap position-relative d-flex align-items-center justify-content-center text-animation">
-        <img src="wp-content/uploads/2023/05/BackgroundImg.png" className="d-md-none d-block backgroundImage-img" />
-        <img src="wp-content/uploads/2023/05/BackgroundImg.png" className="d-md-block d-none backgroundImage-img backgroundImage-img-mobile" />
+        <img src="/site-content/uploads/2023/05/BackgroundImg.png" className="d-md-none d-block backgroundImage-img" />
+        <img src="/site-content/uploads/2023/05/BackgroundImg.png" className="d-md-block d-none backgroundImage-img backgroundImage-img-mobile" />
         <div className="container text-center">
           <h1 className="title-big color-secondary position-relative text-animation">Meet our qualified team</h1>
           <div className="d-flex justify-content-center align-items-center pt-40 text-animation">
